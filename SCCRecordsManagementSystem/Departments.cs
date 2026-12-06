@@ -55,6 +55,36 @@ namespace SCCRecordsManagementSystem
                             DataTable dt = new DataTable();
                             adapter.Fill(dt);
                             dtgDepartment.DataSource = dt;
+                            // Move Edit and Delete buttons to the last columns
+                            dtgDepartment.SuspendLayout();
+
+                            // Adjust Edit button column width
+                            if (dtgDepartment.Columns.Contains("colEditDepartment"))
+                            {
+                                dtgDepartment.Columns["colEditDepartment"].AutoSizeMode =
+                                    DataGridViewAutoSizeColumnMode.AllCells;
+                            }
+
+                            // Adjust Delete button column width
+                            if (dtgDepartment.Columns.Contains("colDeleteDepartment"))
+                            {
+                                dtgDepartment.Columns["colDeleteDepartment"].AutoSizeMode =
+                                    DataGridViewAutoSizeColumnMode.AllCells;
+                            }
+
+                            if (dtgDepartment.Columns.Contains("colEditDepartment"))
+                            {
+                                dtgDepartment.Columns["colEditDepartment"].DisplayIndex =
+                                    dtgDepartment.Columns.Count - 1;
+                            }
+
+                            if (dtgDepartment.Columns.Contains("colDeleteDepartment"))
+                            {
+                                dtgDepartment.Columns["colDeleteDepartment"].DisplayIndex =
+                                    dtgDepartment.Columns.Count - 1;
+                            }
+
+                            dtgDepartment.ResumeLayout();
 
                             lblTotalDepartments.Text = "Total: " + dt.Rows.Count + " department(s)";
 
@@ -143,7 +173,15 @@ namespace SCCRecordsManagementSystem
                 return;
             }
 
-            int departmentId = Convert.ToInt32(dtgDepartment.CurrentRow.Cells["colDepartmentId"].Value);
+            DataRowView row = dtgDepartment.CurrentRow.DataBoundItem as DataRowView;
+
+            if (row == null)
+            {
+                clearDepartmentDetails();
+                return;
+            }
+
+            int departmentId = Convert.ToInt32(row["department_id"]);
 
             try
             {
@@ -213,8 +251,15 @@ namespace SCCRecordsManagementSystem
                 return;
             }
 
-            int departmentId = Convert.ToInt32(dtgDepartment.Rows[e.RowIndex].Cells["colDepartmentId"].Value);
-            string departmentCode = dtgDepartment.Rows[e.RowIndex].Cells["colDepartmentCode"].Value.ToString();
+            DataRowView row = dtgDepartment.Rows[e.RowIndex].DataBoundItem as DataRowView;
+
+            if (row == null)
+            {
+                return;
+            }
+
+            int departmentId = Convert.ToInt32(row["department_id"]);
+            string departmentCode = row["department_code"].ToString();
 
             if (dtgDepartment.Columns[e.ColumnIndex].Name == "colEditDepartment")
             {

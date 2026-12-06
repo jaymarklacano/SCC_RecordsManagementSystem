@@ -1133,7 +1133,7 @@ namespace SCCRecordsManagementSystem
             {
                 // The detector is created for a 640 x 480 picture. detectFaces() creates it again when the picture size is different.
                 faceDetectorSize = new OpenCvSharp.Size(640, 480);
-                faceDetector = FaceDetectorYN.Create(detectorPath, "", faceDetectorSize, 0.8f, 0.3f, 5000);
+               faceDetector = new FaceDetectorYN(detectorPath, "", faceDetectorSize, 0.8f, 0.3f, 5000);
                 faceRecognizer = CvDnn.ReadNetFromOnnx(recognizerPath);
             }
             catch (OpenCVException)
@@ -1174,7 +1174,8 @@ namespace SCCRecordsManagementSystem
             {
                 faceDetector.Dispose();
                 faceDetectorSize = picture.Size();
-                faceDetector = FaceDetectorYN.Create(Path.Combine(Application.StartupPath, detectorFileName), "", faceDetectorSize, 0.8f, 0.3f, 5000);
+                faceDetector = new FaceDetectorYN(
+                Path.Combine(Application.StartupPath, detectorFileName),"",faceDetectorSize,0.8f,0.3f,5000);
             }
 
             List<FaceInfo> foundFaces = new List<FaceInfo>();

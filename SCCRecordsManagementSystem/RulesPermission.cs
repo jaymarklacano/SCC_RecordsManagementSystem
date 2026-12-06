@@ -688,5 +688,10 @@ namespace SCCRecordsManagementSystem
             LoadRolePermissions();
             LoadPermissionSummary();
         }
+
+        private void lblTitle_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

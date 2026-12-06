@@ -69,8 +69,8 @@
             this.txtUsername.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.txtUsername.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtUsername.Location = new System.Drawing.Point(3, 18);
-            this.txtUsername.Name = "txtUsername";
             this.txtUsername.MaxLength = 50;
+            this.txtUsername.Name = "txtUsername";
             this.txtUsername.Size = new System.Drawing.Size(276, 15);
             this.txtUsername.TabIndex = 0;
             // 
@@ -88,8 +88,8 @@
             this.txtPassword.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtPassword.Location = new System.Drawing.Point(3, 18);
-            this.txtPassword.Name = "txtPassword";
             this.txtPassword.MaxLength = 100;
+            this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(276, 15);
             this.txtPassword.TabIndex = 0;
             this.txtPassword.UseSystemPasswordChar = true;
@@ -111,10 +111,11 @@
             // 
             this.lnkCreateNewAccount.AutoSize = true;
             this.lnkCreateNewAccount.BackColor = System.Drawing.Color.Transparent;
-            this.lnkCreateNewAccount.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
-            this.lnkCreateNewAccount.Location = new System.Drawing.Point(821, 487);
+            this.lnkCreateNewAccount.Font = new System.Drawing.Font("Rockwell", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lnkCreateNewAccount.LinkColor = System.Drawing.Color.DarkGreen;
+            this.lnkCreateNewAccount.Location = new System.Drawing.Point(808, 487);
             this.lnkCreateNewAccount.Name = "lnkCreateNewAccount";
-            this.lnkCreateNewAccount.Size = new System.Drawing.Size(98, 16);
+            this.lnkCreateNewAccount.Size = new System.Drawing.Size(121, 18);
             this.lnkCreateNewAccount.TabIndex = 5;
             this.lnkCreateNewAccount.TabStop = true;
             this.lnkCreateNewAccount.Text = "Create Account";
@@ -128,7 +129,7 @@
             this.chkShowPassword.ForeColor = System.Drawing.Color.White;
             this.chkShowPassword.Location = new System.Drawing.Point(919, 410);
             this.chkShowPassword.Name = "chkShowPassword";
-            this.chkShowPassword.Size = new System.Drawing.Size(122, 20);
+            this.chkShowPassword.Size = new System.Drawing.Size(125, 20);
             this.chkShowPassword.TabIndex = 2;
             this.chkShowPassword.Text = "Show Password";
             this.chkShowPassword.UseVisualStyleBackColor = false;

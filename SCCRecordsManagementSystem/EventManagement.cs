@@ -23,6 +23,7 @@ namespace SCCRecordsManagementSystem
         public EventManagement()
         {
             InitializeComponent();
+            ConfigureEventGrid();
         }
 
         private void EventManagement_Load(object sender, EventArgs e)
@@ -653,6 +654,119 @@ namespace SCCRecordsManagementSystem
             RulesPermission rulesPermission = new RulesPermission();
             rulesPermission.Show();
             this.Close();
+        }
+
+        private void ConfigureEventGrid()
+        {
+            dtgEventManagement.AutoGenerateColumns = false;
+            dtgEventManagement.Columns.Clear();
+
+            // Event ID
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventId",
+                DataPropertyName = "event_id",
+                HeaderText = "Event ID",
+                Visible = false
+            });
+
+            // Event Name
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventName",
+                DataPropertyName = "event_name",
+                HeaderText = "Event Name",
+                FillWeight = 150
+            });
+
+            // Venue
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventVenue",
+                DataPropertyName = "venue",
+                HeaderText = "Venue"
+            });
+
+            // Dates
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventDates",
+                DataPropertyName = "event_dates",
+                HeaderText = "Event Dates"
+            });
+
+            // Periods
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventPeriods",
+                DataPropertyName = "periods",
+                HeaderText = "Periods"
+            });
+
+            // Participants
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventParticipants",
+                DataPropertyName = "participants",
+                HeaderText = "Participants"
+            });
+
+            // Logout requirement
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventLogOut",
+                DataPropertyName = "log_out",
+                HeaderText = "Requires Log Out"
+            });
+
+            // Students
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventStudents",
+                DataPropertyName = "students",
+                HeaderText = "Students"
+            });
+
+            // Status
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventStatus",
+                DataPropertyName = "status",
+                HeaderText = "Status"
+            });
+
+            // Start Date
+            dtgEventManagement.Columns.Add(new DataGridViewTextBoxColumn
+            {
+                Name = "colEventStartDate",
+                DataPropertyName = "start_date",
+                HeaderText = "Start Date",
+                Visible = false
+            });
+
+            // Edit Button
+            dtgEventManagement.Columns.Add(new DataGridViewButtonColumn
+            {
+                Name = "colEditEvent",
+                HeaderText = "Action",
+                Text = "Edit",
+                UseColumnTextForButtonValue = true,
+                Width = 65
+            });
+
+            // Delete Button
+            dtgEventManagement.Columns.Add(new DataGridViewButtonColumn
+            {
+                Name = "colDeleteEvent",
+                HeaderText = "",
+                Text = "Delete",
+                UseColumnTextForButtonValue = true,
+                Width = 75
+            });
+
+            dtgEventManagement.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dtgEventManagement.MultiSelect = false;
+            dtgEventManagement.AllowUserToAddRows = false;
         }
     }
 }

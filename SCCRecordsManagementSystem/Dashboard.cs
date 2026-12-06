@@ -358,5 +358,10 @@ namespace SCCRecordsManagementSystem
             timerClock.Stop();
             Database.exitIfNoFormIsOpen(this);
         }
+
+        private void chtAttendanceOverview_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

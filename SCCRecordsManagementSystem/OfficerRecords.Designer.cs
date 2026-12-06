@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
             this.lblNoRecord = new System.Windows.Forms.Label();
             this.lblListInfo = new System.Windows.Forms.Label();
             this.lblTotalOfficersTitle = new System.Windows.Forms.Label();
@@ -62,10 +61,165 @@
             this.lblSearch = new System.Windows.Forms.Label();
             this.btnDeleteOfficer = new System.Windows.Forms.Button();
             this.btnEditOfficer = new System.Windows.Forms.Button();
+            this.pnlTotalOfficers.SuspendLayout();
+            this.pnlOfficerFilter.SuspendLayout();
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgOfficer)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
+            // 
+            // lblNoRecord
+            // 
+            this.lblNoRecord.BackColor = System.Drawing.Color.White;
+            this.lblNoRecord.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNoRecord.ForeColor = System.Drawing.Color.DimGray;
+            this.lblNoRecord.Location = new System.Drawing.Point(560, 350);
+            this.lblNoRecord.Name = "lblNoRecord";
+            this.lblNoRecord.Size = new System.Drawing.Size(500, 40);
+            this.lblNoRecord.TabIndex = 0;
+            this.lblNoRecord.Text = "No officers found.";
+            this.lblNoRecord.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblNoRecord.Visible = false;
+            // 
+            // lblListInfo
+            // 
+            this.lblListInfo.BackColor = System.Drawing.Color.Transparent;
+            this.lblListInfo.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblListInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
+            this.lblListInfo.Location = new System.Drawing.Point(325, 588);
+            this.lblListInfo.Name = "lblListInfo";
+            this.lblListInfo.Size = new System.Drawing.Size(968, 22);
+            this.lblListInfo.TabIndex = 0;
+            // 
+            // lblTotalOfficersTitle
+            // 
+            this.lblTotalOfficersTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTotalOfficersTitle.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalOfficersTitle.Location = new System.Drawing.Point(0, 4);
+            this.lblTotalOfficersTitle.Name = "lblTotalOfficersTitle";
+            this.lblTotalOfficersTitle.Size = new System.Drawing.Size(160, 20);
+            this.lblTotalOfficersTitle.TabIndex = 0;
+            this.lblTotalOfficersTitle.Text = "Total Officers";
+            this.lblTotalOfficersTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblTotalOfficers
+            // 
+            this.lblTotalOfficers.BackColor = System.Drawing.Color.Transparent;
+            this.lblTotalOfficers.Font = new System.Drawing.Font("Cambria", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalOfficers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
+            this.lblTotalOfficers.Location = new System.Drawing.Point(3, 26);
+            this.lblTotalOfficers.Name = "lblTotalOfficers";
+            this.lblTotalOfficers.Size = new System.Drawing.Size(157, 34);
+            this.lblTotalOfficers.TabIndex = 0;
+            this.lblTotalOfficers.Text = "0";
+            this.lblTotalOfficers.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // pnlTotalOfficers
+            // 
+            this.pnlTotalOfficers.BackColor = System.Drawing.Color.PowderBlue;
+            this.pnlTotalOfficers.Controls.Add(this.lblTotalOfficersTitle);
+            this.pnlTotalOfficers.Controls.Add(this.lblTotalOfficers);
+            this.pnlTotalOfficers.Location = new System.Drawing.Point(795, 6);
+            this.pnlTotalOfficers.Name = "pnlTotalOfficers";
+            this.pnlTotalOfficers.Size = new System.Drawing.Size(160, 64);
+            this.pnlTotalOfficers.TabIndex = 0;
+            // 
+            // btnShowAllOfficers
+            // 
+            this.btnShowAllOfficers.BackColor = System.Drawing.Color.White;
+            this.btnShowAllOfficers.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnShowAllOfficers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnShowAllOfficers.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnShowAllOfficers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
+            this.btnShowAllOfficers.Location = new System.Drawing.Point(630, 20);
+            this.btnShowAllOfficers.Name = "btnShowAllOfficers";
+            this.btnShowAllOfficers.Size = new System.Drawing.Size(150, 40);
+            this.btnShowAllOfficers.TabIndex = 0;
+            this.btnShowAllOfficers.Text = "Show All";
+            this.btnShowAllOfficers.UseVisualStyleBackColor = false;
+            this.btnShowAllOfficers.Click += new System.EventHandler(this.btnShowAllOfficers_Click);
+            // 
+            // cmbSchoolYearOfficer
+            // 
+            this.cmbSchoolYearOfficer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbSchoolYearOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbSchoolYearOfficer.FormattingEnabled = true;
+            this.cmbSchoolYearOfficer.Location = new System.Drawing.Point(445, 32);
+            this.cmbSchoolYearOfficer.Name = "cmbSchoolYearOfficer";
+            this.cmbSchoolYearOfficer.Size = new System.Drawing.Size(170, 25);
+            this.cmbSchoolYearOfficer.TabIndex = 0;
+            this.cmbSchoolYearOfficer.SelectedIndexChanged += new System.EventHandler(this.filter_Changed);
+            // 
+            // lblSchoolYear
+            // 
+            this.lblSchoolYear.AutoSize = true;
+            this.lblSchoolYear.BackColor = System.Drawing.Color.Transparent;
+            this.lblSchoolYear.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSchoolYear.Location = new System.Drawing.Point(445, 8);
+            this.lblSchoolYear.Name = "lblSchoolYear";
+            this.lblSchoolYear.Size = new System.Drawing.Size(96, 17);
+            this.lblSchoolYear.TabIndex = 0;
+            this.lblSchoolYear.Text = "School Year :";
+            // 
+            // cmbPositionOfficer
+            // 
+            this.cmbPositionOfficer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbPositionOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbPositionOfficer.FormattingEnabled = true;
+            this.cmbPositionOfficer.Location = new System.Drawing.Point(230, 32);
+            this.cmbPositionOfficer.Name = "cmbPositionOfficer";
+            this.cmbPositionOfficer.Size = new System.Drawing.Size(200, 25);
+            this.cmbPositionOfficer.TabIndex = 0;
+            this.cmbPositionOfficer.SelectedIndexChanged += new System.EventHandler(this.filter_Changed);
+            // 
+            // lblPosition
+            // 
+            this.lblPosition.AutoSize = true;
+            this.lblPosition.BackColor = System.Drawing.Color.Transparent;
+            this.lblPosition.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPosition.Location = new System.Drawing.Point(230, 8);
+            this.lblPosition.Name = "lblPosition";
+            this.lblPosition.Size = new System.Drawing.Size(73, 17);
+            this.lblPosition.TabIndex = 0;
+            this.lblPosition.Text = "Position :";
+            // 
+            // cmbDepartmentOfficer
+            // 
+            this.cmbDepartmentOfficer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbDepartmentOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbDepartmentOfficer.FormattingEnabled = true;
+            this.cmbDepartmentOfficer.Location = new System.Drawing.Point(15, 32);
+            this.cmbDepartmentOfficer.Name = "cmbDepartmentOfficer";
+            this.cmbDepartmentOfficer.Size = new System.Drawing.Size(200, 25);
+            this.cmbDepartmentOfficer.TabIndex = 0;
+            this.cmbDepartmentOfficer.SelectedIndexChanged += new System.EventHandler(this.filter_Changed);
+            // 
+            // lblDepartment
+            // 
+            this.lblDepartment.AutoSize = true;
+            this.lblDepartment.BackColor = System.Drawing.Color.Transparent;
+            this.lblDepartment.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDepartment.Location = new System.Drawing.Point(15, 8);
+            this.lblDepartment.Name = "lblDepartment";
+            this.lblDepartment.Size = new System.Drawing.Size(64, 17);
+            this.lblDepartment.TabIndex = 0;
+            this.lblDepartment.Text = "Course :";
+            // 
+            // pnlOfficerFilter
+            // 
+            this.pnlOfficerFilter.BackColor = System.Drawing.Color.LightBlue;
+            this.pnlOfficerFilter.Controls.Add(this.pnlTotalOfficers);
+            this.pnlOfficerFilter.Controls.Add(this.btnShowAllOfficers);
+            this.pnlOfficerFilter.Controls.Add(this.cmbSchoolYearOfficer);
+            this.pnlOfficerFilter.Controls.Add(this.lblSchoolYear);
+            this.pnlOfficerFilter.Controls.Add(this.cmbPositionOfficer);
+            this.pnlOfficerFilter.Controls.Add(this.lblPosition);
+            this.pnlOfficerFilter.Controls.Add(this.cmbDepartmentOfficer);
+            this.pnlOfficerFilter.Controls.Add(this.lblDepartment);
+            this.pnlOfficerFilter.Location = new System.Drawing.Point(325, 57);
+            this.pnlOfficerFilter.Name = "pnlOfficerFilter";
+            this.pnlOfficerFilter.Size = new System.Drawing.Size(968, 76);
+            this.pnlOfficerFilter.TabIndex = 1;
             // 
             // pnlHeader
             // 
@@ -79,59 +233,58 @@
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Cambria", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.Color.GhostWhite;
-            this.lblTitle.Location = new System.Drawing.Point(78, 18);
+            this.lblTitle.Location = new System.Drawing.Point(24, 9);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(138, 21);
+            this.lblTitle.Size = new System.Drawing.Size(151, 23);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Officer Records";
             // 
             // dtgOfficer
             // 
-            this.dtgOfficer.BackgroundColor = System.Drawing.Color.LightSteelBlue;
+            this.dtgOfficer.AllowUserToAddRows = false;
+            this.dtgOfficer.AllowUserToDeleteRows = false;
+            this.dtgOfficer.AllowUserToResizeRows = false;
+            this.dtgOfficer.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dtgOfficer.BackgroundColor = System.Drawing.Color.PowderBlue;
             this.dtgOfficer.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dtgOfficer.Location = new System.Drawing.Point(325, 187);
-            this.dtgOfficer.Name = "dtgOfficer";
-            this.dtgOfficer.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dtgOfficer_CellDoubleClick);
-            this.dtgOfficer.ReadOnly = true;
-            this.dtgOfficer.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dtgOfficer.RowHeadersVisible = false;
             this.dtgOfficer.MultiSelect = false;
-            this.dtgOfficer.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dtgOfficer.AllowUserToResizeRows = false;
-            this.dtgOfficer.AllowUserToDeleteRows = false;
-            this.dtgOfficer.AllowUserToAddRows = false;
+            this.dtgOfficer.Name = "dtgOfficer";
+            this.dtgOfficer.ReadOnly = true;
+            this.dtgOfficer.RowHeadersVisible = false;
             this.dtgOfficer.RowHeadersWidth = 51;
             this.dtgOfficer.RowTemplate.Height = 24;
+            this.dtgOfficer.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgOfficer.Size = new System.Drawing.Size(968, 395);
             this.dtgOfficer.TabIndex = 28;
+            this.dtgOfficer.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dtgOfficer_CellDoubleClick);
             // 
             // btnAddOfficer
             // 
+            this.btnAddOfficer.BackColor = System.Drawing.Color.LightBlue;
+            this.btnAddOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAddOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAddOfficer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
             this.btnAddOfficer.Location = new System.Drawing.Point(1164, 140);
             this.btnAddOfficer.Name = "btnAddOfficer";
-            this.btnAddOfficer.Click += new System.EventHandler(this.btnAddOfficer_Click);
-            this.btnAddOfficer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
-            this.btnAddOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAddOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAddOfficer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
             this.btnAddOfficer.Size = new System.Drawing.Size(129, 40);
             this.btnAddOfficer.TabIndex = 29;
             this.btnAddOfficer.Text = "Add Officer";
             this.btnAddOfficer.UseVisualStyleBackColor = false;
+            this.btnAddOfficer.Click += new System.EventHandler(this.btnAddOfficer_Click);
             // 
             // txtSearchOfficer
             // 
-            this.txtSearchOfficer.Location = new System.Drawing.Point(398, 149);
-            this.txtSearchOfficer.Multiline = false;
-            this.txtSearchOfficer.Name = "txtSearchOfficer";
-            this.txtSearchOfficer.TextChanged += new System.EventHandler(this.filter_Changed);
-            this.txtSearchOfficer.MaxLength = 60;
             this.txtSearchOfficer.Font = new System.Drawing.Font("Cambria", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtSearchOfficer.Location = new System.Drawing.Point(398, 149);
+            this.txtSearchOfficer.MaxLength = 60;
+            this.txtSearchOfficer.Name = "txtSearchOfficer";
             this.txtSearchOfficer.Size = new System.Drawing.Size(480, 27);
             this.txtSearchOfficer.TabIndex = 31;
+            this.txtSearchOfficer.TextChanged += new System.EventHandler(this.filter_Changed);
             // 
             // panel1
             // 
@@ -157,6 +310,7 @@
             // btnOffLogout
             // 
             this.btnOffLogout.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffLogout.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnOffLogout.Font = new System.Drawing.Font("Cambria", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnOffLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(201)))), ((int)(((byte)(75)))), ((int)(((byte)(80)))));
@@ -164,201 +318,200 @@
             this.btnOffLogout.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffLogout.Location = new System.Drawing.Point(22, 560);
             this.btnOffLogout.Name = "btnOffLogout";
-            this.btnOffLogout.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffLogout.Click += new System.EventHandler(this.btnOffLogout_Click);
             this.btnOffLogout.Size = new System.Drawing.Size(277, 38);
             this.btnOffLogout.TabIndex = 11;
             this.btnOffLogout.Text = "   LogOut";
             this.btnOffLogout.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffLogout.UseVisualStyleBackColor = false;
+            this.btnOffLogout.Click += new System.EventHandler(this.btnOffLogout_Click);
             // 
             // btnOffDash
             // 
             this.btnOffDash.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffDash.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffDash.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffDash.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffDash.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffDash.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffDash.Image = global::SCCRecordsManagementSystem.Properties.Resources.house__1_;
             this.btnOffDash.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffDash.Location = new System.Drawing.Point(22, 123);
             this.btnOffDash.Name = "btnOffDash";
-            this.btnOffDash.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffDash.Click += new System.EventHandler(this.btnOffDash_Click);
             this.btnOffDash.Size = new System.Drawing.Size(277, 36);
             this.btnOffDash.TabIndex = 1;
             this.btnOffDash.Text = "   Dashboard";
             this.btnOffDash.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffDash.UseVisualStyleBackColor = false;
+            this.btnOffDash.Click += new System.EventHandler(this.btnOffDash_Click);
             // 
             // btnOffRules
             // 
             this.btnOffRules.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffRules.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffRules.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffRules.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffRules.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffRules.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffRules.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_rules_book_24;
             this.btnOffRules.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffRules.Location = new System.Drawing.Point(22, 465);
             this.btnOffRules.Name = "btnOffRules";
-            this.btnOffRules.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffRules.Click += new System.EventHandler(this.btnOffRules_Click);
             this.btnOffRules.Size = new System.Drawing.Size(277, 36);
             this.btnOffRules.TabIndex = 10;
             this.btnOffRules.Text = "   Rules and Permission";
             this.btnOffRules.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffRules.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffRules.UseVisualStyleBackColor = false;
+            this.btnOffRules.Click += new System.EventHandler(this.btnOffRules_Click);
             // 
             // btnOffObligation
             // 
             this.btnOffObligation.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffObligation.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffObligation.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffObligation.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffObligation.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffObligation.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffObligation.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_user_24;
             this.btnOffObligation.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffObligation.Location = new System.Drawing.Point(22, 427);
             this.btnOffObligation.Name = "btnOffObligation";
-            this.btnOffObligation.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffObligation.Click += new System.EventHandler(this.btnOffObligation_Click);
             this.btnOffObligation.Size = new System.Drawing.Size(277, 36);
             this.btnOffObligation.TabIndex = 9;
             this.btnOffObligation.Text = "   Obligations";
             this.btnOffObligation.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffObligation.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffObligation.UseVisualStyleBackColor = false;
+            this.btnOffObligation.Click += new System.EventHandler(this.btnOffObligation_Click);
             // 
             // btnOffReport
             // 
             this.btnOffReport.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffReport.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffReport.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffReport.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffReport.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffReport.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffReport.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_analysis_24;
             this.btnOffReport.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffReport.Location = new System.Drawing.Point(22, 389);
             this.btnOffReport.Name = "btnOffReport";
-            this.btnOffReport.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffReport.Click += new System.EventHandler(this.btnOffReport_Click);
             this.btnOffReport.Size = new System.Drawing.Size(277, 36);
             this.btnOffReport.TabIndex = 8;
             this.btnOffReport.Text = "   Reports and Analysis";
             this.btnOffReport.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffReport.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffReport.UseVisualStyleBackColor = false;
+            this.btnOffReport.Click += new System.EventHandler(this.btnOffReport_Click);
             // 
             // btnOffAttendance
             // 
             this.btnOffAttendance.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffAttendance.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffAttendance.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffAttendance.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffAttendance.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffAttendance.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffAttendance.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_pass_fail_24;
             this.btnOffAttendance.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffAttendance.Location = new System.Drawing.Point(22, 351);
             this.btnOffAttendance.Name = "btnOffAttendance";
-            this.btnOffAttendance.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffAttendance.Click += new System.EventHandler(this.btnOffAttendance_Click);
             this.btnOffAttendance.Size = new System.Drawing.Size(277, 36);
             this.btnOffAttendance.TabIndex = 7;
             this.btnOffAttendance.Text = "   Attendance Monitoring";
             this.btnOffAttendance.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffAttendance.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffAttendance.UseVisualStyleBackColor = false;
+            this.btnOffAttendance.Click += new System.EventHandler(this.btnOffAttendance_Click);
             // 
             // btnOffEvent
             // 
             this.btnOffEvent.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffEvent.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffEvent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffEvent.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffEvent.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffEvent.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffEvent.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_event_accepted_tentatively_24;
             this.btnOffEvent.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffEvent.Location = new System.Drawing.Point(22, 313);
             this.btnOffEvent.Name = "btnOffEvent";
-            this.btnOffEvent.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffEvent.Click += new System.EventHandler(this.btnOffEvent_Click);
             this.btnOffEvent.Size = new System.Drawing.Size(277, 36);
             this.btnOffEvent.TabIndex = 6;
             this.btnOffEvent.Text = "   Event Management";
             this.btnOffEvent.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffEvent.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffEvent.UseVisualStyleBackColor = false;
+            this.btnOffEvent.Click += new System.EventHandler(this.btnOffEvent_Click);
             // 
             // btnOffFace
             // 
             this.btnOffFace.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffFace.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffFace.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffFace.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffFace.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffFace.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffFace.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_facial_recognition_24;
             this.btnOffFace.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffFace.Location = new System.Drawing.Point(22, 275);
             this.btnOffFace.Name = "btnOffFace";
-            this.btnOffFace.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffFace.Click += new System.EventHandler(this.btnOffFace_Click);
             this.btnOffFace.Size = new System.Drawing.Size(277, 36);
             this.btnOffFace.TabIndex = 5;
             this.btnOffFace.Text = "   Face Recognition";
             this.btnOffFace.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffFace.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffFace.UseVisualStyleBackColor = false;
+            this.btnOffFace.Click += new System.EventHandler(this.btnOffFace_Click);
             // 
             // btnOffOfficer
             // 
             this.btnOffOfficer.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffOfficer.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffOfficer.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffOfficer.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffOfficer.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_management_24;
             this.btnOffOfficer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffOfficer.Location = new System.Drawing.Point(22, 237);
             this.btnOffOfficer.Name = "btnOffOfficer";
-            this.btnOffOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffOfficer.Click += new System.EventHandler(this.btnOffOfficer_Click);
             this.btnOffOfficer.Size = new System.Drawing.Size(277, 36);
             this.btnOffOfficer.TabIndex = 4;
             this.btnOffOfficer.Text = "   Officer Records";
             this.btnOffOfficer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffOfficer.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffOfficer.UseVisualStyleBackColor = false;
+            this.btnOffOfficer.Click += new System.EventHandler(this.btnOffOfficer_Click);
             // 
             // btnOffStudent
             // 
             this.btnOffStudent.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffStudent.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffStudent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffStudent.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffStudent.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffStudent.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffStudent.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_what_i_do_241;
             this.btnOffStudent.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffStudent.Location = new System.Drawing.Point(22, 199);
             this.btnOffStudent.Name = "btnOffStudent";
-            this.btnOffStudent.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffStudent.Click += new System.EventHandler(this.btnOffStudent_Click);
             this.btnOffStudent.Size = new System.Drawing.Size(277, 36);
             this.btnOffStudent.TabIndex = 3;
             this.btnOffStudent.Text = "   Student Records";
             this.btnOffStudent.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffStudent.UseVisualStyleBackColor = false;
+            this.btnOffStudent.Click += new System.EventHandler(this.btnOffStudent_Click);
             // 
             // btnOffDept
             // 
             this.btnOffDept.BackColor = System.Drawing.Color.Transparent;
+            this.btnOffDept.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnOffDept.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOffDept.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOffDept.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnOffDept.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnOffDept.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_building_24__1_;
             this.btnOffDept.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffDept.Location = new System.Drawing.Point(22, 161);
             this.btnOffDept.Name = "btnOffDept";
-            this.btnOffDept.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnOffDept.Click += new System.EventHandler(this.btnOffDept_Click);
             this.btnOffDept.Size = new System.Drawing.Size(277, 36);
             this.btnOffDept.TabIndex = 2;
             this.btnOffDept.Text = "   Departments";
             this.btnOffDept.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnOffDept.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOffDept.UseVisualStyleBackColor = false;
+            this.btnOffDept.Click += new System.EventHandler(this.btnOffDept_Click);
             // 
             // lblSearch
             // 
@@ -368,193 +521,39 @@
             this.lblSearch.ForeColor = System.Drawing.Color.Black;
             this.lblSearch.Location = new System.Drawing.Point(325, 152);
             this.lblSearch.Name = "lblSearch";
-            this.lblSearch.Size = new System.Drawing.Size(67, 20);
+            this.lblSearch.Size = new System.Drawing.Size(71, 20);
             this.lblSearch.TabIndex = 40;
             this.lblSearch.Text = "Search :";
             // 
             // btnDeleteOfficer
             // 
+            this.btnDeleteOfficer.BackColor = System.Drawing.Color.LightBlue;
+            this.btnDeleteOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDeleteOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDeleteOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDeleteOfficer.ForeColor = System.Drawing.Color.Firebrick;
             this.btnDeleteOfficer.Location = new System.Drawing.Point(1029, 140);
             this.btnDeleteOfficer.Name = "btnDeleteOfficer";
-            this.btnDeleteOfficer.Click += new System.EventHandler(this.btnDeleteOfficer_Click);
-            this.btnDeleteOfficer.ForeColor = System.Drawing.Color.Firebrick;
-            this.btnDeleteOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDeleteOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDeleteOfficer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
             this.btnDeleteOfficer.Size = new System.Drawing.Size(129, 40);
             this.btnDeleteOfficer.TabIndex = 41;
             this.btnDeleteOfficer.Text = "Delete";
             this.btnDeleteOfficer.UseVisualStyleBackColor = false;
+            this.btnDeleteOfficer.Click += new System.EventHandler(this.btnDeleteOfficer_Click);
             // 
             // btnEditOfficer
             // 
+            this.btnEditOfficer.BackColor = System.Drawing.Color.LightBlue;
+            this.btnEditOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEditOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEditOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEditOfficer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
             this.btnEditOfficer.Location = new System.Drawing.Point(894, 140);
             this.btnEditOfficer.Name = "btnEditOfficer";
-            this.btnEditOfficer.Click += new System.EventHandler(this.btnEditOfficer_Click);
-            this.btnEditOfficer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
-            this.btnEditOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEditOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEditOfficer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
             this.btnEditOfficer.Size = new System.Drawing.Size(129, 40);
             this.btnEditOfficer.TabIndex = 42;
             this.btnEditOfficer.Text = "Edit";
             this.btnEditOfficer.UseVisualStyleBackColor = false;
-            // 
-            // pnlOfficerFilter
-            // 
-            this.pnlOfficerFilter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
-            this.pnlOfficerFilter.Controls.Add(this.pnlTotalOfficers);
-            this.pnlOfficerFilter.Controls.Add(this.btnShowAllOfficers);
-            this.pnlOfficerFilter.Controls.Add(this.cmbSchoolYearOfficer);
-            this.pnlOfficerFilter.Controls.Add(this.lblSchoolYear);
-            this.pnlOfficerFilter.Controls.Add(this.cmbPositionOfficer);
-            this.pnlOfficerFilter.Controls.Add(this.lblPosition);
-            this.pnlOfficerFilter.Controls.Add(this.cmbDepartmentOfficer);
-            this.pnlOfficerFilter.Controls.Add(this.lblDepartment);
-            this.pnlOfficerFilter.Location = new System.Drawing.Point(325, 57);
-            this.pnlOfficerFilter.Name = "pnlOfficerFilter";
-            this.pnlOfficerFilter.Size = new System.Drawing.Size(968, 76);
-            this.pnlOfficerFilter.TabIndex = 1;
-            // 
-            // lblDepartment
-            // 
-            this.lblDepartment.AutoSize = true;
-            this.lblDepartment.BackColor = System.Drawing.Color.Transparent;
-            this.lblDepartment.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDepartment.Location = new System.Drawing.Point(15, 8);
-            this.lblDepartment.Name = "lblDepartment";
-            this.lblDepartment.Size = new System.Drawing.Size(95, 17);
-            this.lblDepartment.TabIndex = 0;
-            this.lblDepartment.Text = "Course :";
-            // 
-            // cmbDepartmentOfficer
-            // 
-            this.cmbDepartmentOfficer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbDepartmentOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbDepartmentOfficer.FormattingEnabled = true;
-            this.cmbDepartmentOfficer.Location = new System.Drawing.Point(15, 32);
-            this.cmbDepartmentOfficer.Name = "cmbDepartmentOfficer";
-            this.cmbDepartmentOfficer.Size = new System.Drawing.Size(200, 24);
-            this.cmbDepartmentOfficer.TabIndex = 0;
-            this.cmbDepartmentOfficer.SelectedIndexChanged += new System.EventHandler(this.filter_Changed);
-            // 
-            // lblPosition
-            // 
-            this.lblPosition.AutoSize = true;
-            this.lblPosition.BackColor = System.Drawing.Color.Transparent;
-            this.lblPosition.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPosition.Location = new System.Drawing.Point(230, 8);
-            this.lblPosition.Name = "lblPosition";
-            this.lblPosition.Size = new System.Drawing.Size(70, 17);
-            this.lblPosition.TabIndex = 0;
-            this.lblPosition.Text = "Position :";
-            // 
-            // cmbPositionOfficer
-            // 
-            this.cmbPositionOfficer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbPositionOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbPositionOfficer.FormattingEnabled = true;
-            this.cmbPositionOfficer.Location = new System.Drawing.Point(230, 32);
-            this.cmbPositionOfficer.Name = "cmbPositionOfficer";
-            this.cmbPositionOfficer.Size = new System.Drawing.Size(200, 24);
-            this.cmbPositionOfficer.TabIndex = 0;
-            this.cmbPositionOfficer.SelectedIndexChanged += new System.EventHandler(this.filter_Changed);
-            // 
-            // lblSchoolYear
-            // 
-            this.lblSchoolYear.AutoSize = true;
-            this.lblSchoolYear.BackColor = System.Drawing.Color.Transparent;
-            this.lblSchoolYear.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSchoolYear.Location = new System.Drawing.Point(445, 8);
-            this.lblSchoolYear.Name = "lblSchoolYear";
-            this.lblSchoolYear.Size = new System.Drawing.Size(95, 17);
-            this.lblSchoolYear.TabIndex = 0;
-            this.lblSchoolYear.Text = "School Year :";
-            // 
-            // cmbSchoolYearOfficer
-            // 
-            this.cmbSchoolYearOfficer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbSchoolYearOfficer.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbSchoolYearOfficer.FormattingEnabled = true;
-            this.cmbSchoolYearOfficer.Location = new System.Drawing.Point(445, 32);
-            this.cmbSchoolYearOfficer.Name = "cmbSchoolYearOfficer";
-            this.cmbSchoolYearOfficer.Size = new System.Drawing.Size(170, 24);
-            this.cmbSchoolYearOfficer.TabIndex = 0;
-            this.cmbSchoolYearOfficer.SelectedIndexChanged += new System.EventHandler(this.filter_Changed);
-            // 
-            // btnShowAllOfficers
-            // 
-            this.btnShowAllOfficers.BackColor = System.Drawing.Color.White;
-            this.btnShowAllOfficers.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnShowAllOfficers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnShowAllOfficers.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnShowAllOfficers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
-            this.btnShowAllOfficers.Location = new System.Drawing.Point(630, 20);
-            this.btnShowAllOfficers.Name = "btnShowAllOfficers";
-            this.btnShowAllOfficers.Size = new System.Drawing.Size(150, 40);
-            this.btnShowAllOfficers.TabIndex = 0;
-            this.btnShowAllOfficers.Text = "Show All";
-            this.btnShowAllOfficers.UseVisualStyleBackColor = false;
-            this.btnShowAllOfficers.Click += new System.EventHandler(this.btnShowAllOfficers_Click);
-            // 
-            // pnlTotalOfficers
-            // 
-            this.pnlTotalOfficers.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.pnlTotalOfficers.Controls.Add(this.lblTotalOfficersTitle);
-            this.pnlTotalOfficers.Controls.Add(this.lblTotalOfficers);
-            this.pnlTotalOfficers.Location = new System.Drawing.Point(795, 6);
-            this.pnlTotalOfficers.Name = "pnlTotalOfficers";
-            this.pnlTotalOfficers.Size = new System.Drawing.Size(160, 64);
-            this.pnlTotalOfficers.TabIndex = 0;
-            // 
-            // lblTotalOfficers
-            // 
-            this.lblTotalOfficers.BackColor = System.Drawing.Color.Transparent;
-            this.lblTotalOfficers.Font = new System.Drawing.Font("Cambria", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalOfficers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
-            this.lblTotalOfficers.Location = new System.Drawing.Point(0, 26);
-            this.lblTotalOfficers.Name = "lblTotalOfficers";
-            this.lblTotalOfficers.Size = new System.Drawing.Size(160, 34);
-            this.lblTotalOfficers.TabIndex = 0;
-            this.lblTotalOfficers.Text = "0";
-            this.lblTotalOfficers.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblTotalOfficersTitle
-            // 
-            this.lblTotalOfficersTitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblTotalOfficersTitle.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalOfficersTitle.Location = new System.Drawing.Point(0, 4);
-            this.lblTotalOfficersTitle.Name = "lblTotalOfficersTitle";
-            this.lblTotalOfficersTitle.Size = new System.Drawing.Size(160, 20);
-            this.lblTotalOfficersTitle.TabIndex = 0;
-            this.lblTotalOfficersTitle.Text = "Total Officers";
-            this.lblTotalOfficersTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblListInfo
-            // 
-            this.lblListInfo.BackColor = System.Drawing.Color.Transparent;
-            this.lblListInfo.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblListInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
-            this.lblListInfo.Location = new System.Drawing.Point(325, 588);
-            this.lblListInfo.Name = "lblListInfo";
-            this.lblListInfo.Size = new System.Drawing.Size(968, 22);
-            this.lblListInfo.TabIndex = 0;
-            this.lblListInfo.Text = "";
-            // 
-            // lblNoRecord
-            // 
-            this.lblNoRecord.BackColor = System.Drawing.Color.White;
-            this.lblNoRecord.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNoRecord.ForeColor = System.Drawing.Color.DimGray;
-            this.lblNoRecord.Location = new System.Drawing.Point(560, 350);
-            this.lblNoRecord.Name = "lblNoRecord";
-            this.lblNoRecord.Size = new System.Drawing.Size(500, 40);
-            this.lblNoRecord.TabIndex = 0;
-            this.lblNoRecord.Text = "No officers found.";
-            this.lblNoRecord.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblNoRecord.Visible = false;
+            this.btnEditOfficer.Click += new System.EventHandler(this.btnEditOfficer_Click);
             // 
             // OfficerRecords
             // 
@@ -579,6 +578,9 @@
             this.Text = "SCC Records Management System - Officer Records";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.OfficerRecords_FormClosed);
             this.Load += new System.EventHandler(this.OfficerRecords_Load);
+            this.pnlTotalOfficers.ResumeLayout(false);
+            this.pnlOfficerFilter.ResumeLayout(false);
+            this.pnlOfficerFilter.PerformLayout();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgOfficer)).EndInit();

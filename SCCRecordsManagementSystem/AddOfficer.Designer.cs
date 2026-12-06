@@ -396,9 +396,13 @@
             "Secretary",
             "Treasurer",
             "Auditor",
-            "P.R.O.",
-            "Business Manager",
-            "Representative"});
+            "P.I.O",
+            "Procurement Office 1",
+            "Procurement Office 2",
+            "1st Year Representative",
+            "2nd Year Representative",
+            "3rd Year Representative",
+            "4th Year Representative"});
             this.cmbPosition.Location = new System.Drawing.Point(16, 66);
             this.cmbPosition.Name = "cmbPosition";
             this.cmbPosition.MaxLength = 60;

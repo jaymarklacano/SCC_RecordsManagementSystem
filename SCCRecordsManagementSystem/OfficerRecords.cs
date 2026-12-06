@@ -576,5 +576,7 @@ namespace SCCRecordsManagementSystem
             rulesPermission.Show();
             this.Close();
         }
+
+       
     }
 }

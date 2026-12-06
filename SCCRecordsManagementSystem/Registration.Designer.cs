@@ -85,9 +85,25 @@
             ((System.ComponentModel.ISupportInitialize)(this.picCameraPreview)).BeginInit();
             this.SuspendLayout();
             // 
+            // timerCamera
+            // 
+            this.timerCamera.Interval = 50;
+            this.timerCamera.Tick += new System.EventHandler(this.timerCamera_Tick);
+            // 
+            // lblCaptureStatus
+            // 
+            this.lblCaptureStatus.BackColor = System.Drawing.Color.Transparent;
+            this.lblCaptureStatus.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCaptureStatus.ForeColor = System.Drawing.Color.MidnightBlue;
+            this.lblCaptureStatus.Location = new System.Drawing.Point(18, 484);
+            this.lblCaptureStatus.Name = "lblCaptureStatus";
+            this.lblCaptureStatus.Size = new System.Drawing.Size(590, 24);
+            this.lblCaptureStatus.TabIndex = 0;
+            this.lblCaptureStatus.Text = "Click START CAMERA to begin the face registration.";
+            // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.LightSteelBlue;
+            this.panel1.BackColor = System.Drawing.Color.PowderBlue;
             this.panel1.Controls.Add(this.lblFormTitle);
             this.panel1.Controls.Add(this.lblNumber);
             this.panel1.Controls.Add(this.txtNumber);
@@ -359,11 +375,11 @@
             this.chkReRegister.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkReRegister.Location = new System.Drawing.Point(30, 444);
             this.chkReRegister.Name = "chkReRegister";
-            this.chkReRegister.CheckedChanged += new System.EventHandler(this.chkReRegister_CheckedChanged);
             this.chkReRegister.Size = new System.Drawing.Size(411, 24);
             this.chkReRegister.TabIndex = 44;
             this.chkReRegister.Text = "Re-register face images (capture 5 new pictures)";
             this.chkReRegister.UseVisualStyleBackColor = true;
+            this.chkReRegister.CheckedChanged += new System.EventHandler(this.chkReRegister_CheckedChanged);
             // 
             // lblNote
             // 
@@ -377,7 +393,7 @@
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.LightSteelBlue;
+            this.panel2.BackColor = System.Drawing.Color.PowderBlue;
             this.panel2.Controls.Add(this.lblCaptureStatus);
             this.panel2.Controls.Add(this.progressFaces);
             this.panel2.Controls.Add(this.lblProgress);
@@ -480,66 +496,66 @@
             // picFace5
             // 
             this.picFace5.BackColor = System.Drawing.Color.White;
+            this.picFace5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace5.Location = new System.Drawing.Point(370, 366);
             this.picFace5.Name = "picFace5";
-            this.picFace5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picFace5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace5.Size = new System.Drawing.Size(95, 81);
+            this.picFace5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFace5.TabIndex = 5;
             this.picFace5.TabStop = false;
             // 
             // picFace4
             // 
             this.picFace4.BackColor = System.Drawing.Color.White;
+            this.picFace4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace4.Location = new System.Drawing.Point(370, 279);
             this.picFace4.Name = "picFace4";
-            this.picFace4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picFace4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace4.Size = new System.Drawing.Size(95, 81);
+            this.picFace4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFace4.TabIndex = 4;
             this.picFace4.TabStop = false;
             // 
             // picFace3
             // 
             this.picFace3.BackColor = System.Drawing.Color.White;
+            this.picFace3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace3.Location = new System.Drawing.Point(370, 192);
             this.picFace3.Name = "picFace3";
-            this.picFace3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picFace3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace3.Size = new System.Drawing.Size(95, 81);
+            this.picFace3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFace3.TabIndex = 3;
             this.picFace3.TabStop = false;
             // 
             // picFace2
             // 
             this.picFace2.BackColor = System.Drawing.Color.White;
+            this.picFace2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace2.Location = new System.Drawing.Point(370, 105);
             this.picFace2.Name = "picFace2";
-            this.picFace2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picFace2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace2.Size = new System.Drawing.Size(95, 81);
+            this.picFace2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFace2.TabIndex = 2;
             this.picFace2.TabStop = false;
             // 
             // picFace1
             // 
             this.picFace1.BackColor = System.Drawing.Color.White;
+            this.picFace1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace1.Location = new System.Drawing.Point(370, 18);
             this.picFace1.Name = "picFace1";
-            this.picFace1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picFace1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picFace1.Size = new System.Drawing.Size(95, 81);
+            this.picFace1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFace1.TabIndex = 1;
             this.picFace1.TabStop = false;
             // 
             // picCameraPreview
             // 
             this.picCameraPreview.BackColor = System.Drawing.Color.Black;
+            this.picCameraPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picCameraPreview.Location = new System.Drawing.Point(22, 18);
             this.picCameraPreview.Name = "picCameraPreview";
-            this.picCameraPreview.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picCameraPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picCameraPreview.Size = new System.Drawing.Size(334, 409);
+            this.picCameraPreview.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picCameraPreview.TabIndex = 0;
             this.picCameraPreview.TabStop = false;
             // 
@@ -638,22 +654,6 @@
             this.btnSave.Text = "SAVE STUDENT";
             this.btnSave.UseVisualStyleBackColor = false;
             this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
-            // 
-            // lblCaptureStatus
-            // 
-            this.lblCaptureStatus.BackColor = System.Drawing.Color.Transparent;
-            this.lblCaptureStatus.Font = new System.Drawing.Font("Cambria", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCaptureStatus.ForeColor = System.Drawing.Color.MidnightBlue;
-            this.lblCaptureStatus.Location = new System.Drawing.Point(18, 484);
-            this.lblCaptureStatus.Name = "lblCaptureStatus";
-            this.lblCaptureStatus.Size = new System.Drawing.Size(590, 24);
-            this.lblCaptureStatus.TabIndex = 0;
-            this.lblCaptureStatus.Text = "Click START CAMERA to begin the face registration.";
-            // 
-            // timerCamera
-            // 
-            this.timerCamera.Interval = 50;
-            this.timerCamera.Tick += new System.EventHandler(this.timerCamera_Tick);
             // 
             // Registration
             // 

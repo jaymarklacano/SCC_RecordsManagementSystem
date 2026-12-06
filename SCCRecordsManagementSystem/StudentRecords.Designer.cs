@@ -28,12 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.lblAttendanceSummary = new System.Windows.Forms.Label();
             this.lblTotalStudents = new System.Windows.Forms.Label();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.btnStudentLogout = new System.Windows.Forms.Button();
             this.btnStudentDashboard = new System.Windows.Forms.Button();
@@ -89,6 +88,28 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvStudents)).BeginInit();
             this.SuspendLayout();
             // 
+            // lblAttendanceSummary
+            // 
+            this.lblAttendanceSummary.BackColor = System.Drawing.Color.Transparent;
+            this.lblAttendanceSummary.Font = new System.Drawing.Font("Cambria", 8.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAttendanceSummary.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
+            this.lblAttendanceSummary.Location = new System.Drawing.Point(6, 459);
+            this.lblAttendanceSummary.Name = "lblAttendanceSummary";
+            this.lblAttendanceSummary.Size = new System.Drawing.Size(238, 34);
+            this.lblAttendanceSummary.TabIndex = 0;
+            this.lblAttendanceSummary.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblTotalStudents
+            // 
+            this.lblTotalStudents.BackColor = System.Drawing.Color.Transparent;
+            this.lblTotalStudents.Font = new System.Drawing.Font("Cambria", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalStudents.ForeColor = System.Drawing.Color.MidnightBlue;
+            this.lblTotalStudents.Location = new System.Drawing.Point(610, 597);
+            this.lblTotalStudents.Name = "lblTotalStudents";
+            this.lblTotalStudents.Size = new System.Drawing.Size(675, 20);
+            this.lblTotalStudents.TabIndex = 0;
+            this.lblTotalStudents.Text = "Total: 0 student(s)";
+            // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
@@ -113,6 +134,7 @@
             // btnStudentLogout
             // 
             this.btnStudentLogout.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentLogout.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnStudentLogout.Font = new System.Drawing.Font("Cambria", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnStudentLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(201)))), ((int)(((byte)(75)))), ((int)(((byte)(80)))));
@@ -120,201 +142,200 @@
             this.btnStudentLogout.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentLogout.Location = new System.Drawing.Point(22, 560);
             this.btnStudentLogout.Name = "btnStudentLogout";
-            this.btnStudentLogout.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentLogout.Click += new System.EventHandler(this.btnStudentLogout_Click);
             this.btnStudentLogout.Size = new System.Drawing.Size(277, 38);
             this.btnStudentLogout.TabIndex = 11;
             this.btnStudentLogout.Text = "   LogOut";
             this.btnStudentLogout.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentLogout.UseVisualStyleBackColor = false;
+            this.btnStudentLogout.Click += new System.EventHandler(this.btnStudentLogout_Click);
             // 
             // btnStudentDashboard
             // 
             this.btnStudentDashboard.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentDashboard.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentDashboard.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentDashboard.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentDashboard.Image = global::SCCRecordsManagementSystem.Properties.Resources.house__1_;
             this.btnStudentDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentDashboard.Location = new System.Drawing.Point(22, 123);
             this.btnStudentDashboard.Name = "btnStudentDashboard";
-            this.btnStudentDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentDashboard.Click += new System.EventHandler(this.btnStudentDashboard_Click);
             this.btnStudentDashboard.Size = new System.Drawing.Size(277, 36);
             this.btnStudentDashboard.TabIndex = 1;
             this.btnStudentDashboard.Text = "   Dashboard";
             this.btnStudentDashboard.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentDashboard.UseVisualStyleBackColor = false;
+            this.btnStudentDashboard.Click += new System.EventHandler(this.btnStudentDashboard_Click);
             // 
             // btnStudentRules
             // 
             this.btnStudentRules.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentRules.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentRules.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentRules.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentRules.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentRules.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentRules.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_rules_book_24;
             this.btnStudentRules.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentRules.Location = new System.Drawing.Point(22, 465);
             this.btnStudentRules.Name = "btnStudentRules";
-            this.btnStudentRules.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentRules.Click += new System.EventHandler(this.btnStudentRules_Click);
             this.btnStudentRules.Size = new System.Drawing.Size(277, 36);
             this.btnStudentRules.TabIndex = 10;
             this.btnStudentRules.Text = "   Rules and Permission";
             this.btnStudentRules.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentRules.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentRules.UseVisualStyleBackColor = false;
+            this.btnStudentRules.Click += new System.EventHandler(this.btnStudentRules_Click);
             // 
             // btnStudentObligation
             // 
             this.btnStudentObligation.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentObligation.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentObligation.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentObligation.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentObligation.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentObligation.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentObligation.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_user_24;
             this.btnStudentObligation.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentObligation.Location = new System.Drawing.Point(22, 427);
             this.btnStudentObligation.Name = "btnStudentObligation";
-            this.btnStudentObligation.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentObligation.Click += new System.EventHandler(this.btnStudentObligation_Click);
             this.btnStudentObligation.Size = new System.Drawing.Size(277, 36);
             this.btnStudentObligation.TabIndex = 9;
             this.btnStudentObligation.Text = "Obligations";
             this.btnStudentObligation.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentObligation.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentObligation.UseVisualStyleBackColor = false;
+            this.btnStudentObligation.Click += new System.EventHandler(this.btnStudentObligation_Click);
             // 
             // btnStudentReports
             // 
             this.btnStudentReports.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentReports.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentReports.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentReports.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentReports.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentReports.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentReports.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_analysis_24;
             this.btnStudentReports.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentReports.Location = new System.Drawing.Point(22, 389);
             this.btnStudentReports.Name = "btnStudentReports";
-            this.btnStudentReports.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentReports.Click += new System.EventHandler(this.btnStudentReports_Click);
             this.btnStudentReports.Size = new System.Drawing.Size(277, 36);
             this.btnStudentReports.TabIndex = 8;
             this.btnStudentReports.Text = "   Reports and Analysis";
             this.btnStudentReports.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentReports.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentReports.UseVisualStyleBackColor = false;
+            this.btnStudentReports.Click += new System.EventHandler(this.btnStudentReports_Click);
             // 
             // btnStudentAttendance
             // 
             this.btnStudentAttendance.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentAttendance.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentAttendance.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentAttendance.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentAttendance.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentAttendance.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentAttendance.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_pass_fail_24;
             this.btnStudentAttendance.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentAttendance.Location = new System.Drawing.Point(22, 351);
             this.btnStudentAttendance.Name = "btnStudentAttendance";
-            this.btnStudentAttendance.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentAttendance.Click += new System.EventHandler(this.btnStudentAttendance_Click);
             this.btnStudentAttendance.Size = new System.Drawing.Size(277, 36);
             this.btnStudentAttendance.TabIndex = 7;
             this.btnStudentAttendance.Text = "   Attendance Monitoring";
             this.btnStudentAttendance.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentAttendance.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentAttendance.UseVisualStyleBackColor = false;
+            this.btnStudentAttendance.Click += new System.EventHandler(this.btnStudentAttendance_Click);
             // 
             // btnStudentEvent
             // 
             this.btnStudentEvent.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentEvent.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentEvent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentEvent.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentEvent.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentEvent.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentEvent.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_event_accepted_tentatively_24;
             this.btnStudentEvent.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentEvent.Location = new System.Drawing.Point(22, 313);
             this.btnStudentEvent.Name = "btnStudentEvent";
-            this.btnStudentEvent.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentEvent.Click += new System.EventHandler(this.btnStudentEvent_Click);
             this.btnStudentEvent.Size = new System.Drawing.Size(277, 36);
             this.btnStudentEvent.TabIndex = 6;
             this.btnStudentEvent.Text = "   Event Management";
             this.btnStudentEvent.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentEvent.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentEvent.UseVisualStyleBackColor = false;
+            this.btnStudentEvent.Click += new System.EventHandler(this.btnStudentEvent_Click);
             // 
             // btnStudentFace
             // 
             this.btnStudentFace.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentFace.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentFace.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentFace.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentFace.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentFace.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentFace.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_facial_recognition_24;
             this.btnStudentFace.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentFace.Location = new System.Drawing.Point(22, 275);
             this.btnStudentFace.Name = "btnStudentFace";
-            this.btnStudentFace.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentFace.Click += new System.EventHandler(this.btnStudentFace_Click);
             this.btnStudentFace.Size = new System.Drawing.Size(277, 36);
             this.btnStudentFace.TabIndex = 5;
             this.btnStudentFace.Text = "   Face Recognition";
             this.btnStudentFace.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentFace.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentFace.UseVisualStyleBackColor = false;
+            this.btnStudentFace.Click += new System.EventHandler(this.btnStudentFace_Click);
             // 
             // btnStudentOfficer
             // 
             this.btnStudentOfficer.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentOfficer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentOfficer.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentOfficer.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentOfficer.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentOfficer.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_management_24;
             this.btnStudentOfficer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentOfficer.Location = new System.Drawing.Point(22, 237);
             this.btnStudentOfficer.Name = "btnStudentOfficer";
-            this.btnStudentOfficer.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentOfficer.Click += new System.EventHandler(this.btnStudentOfficer_Click);
             this.btnStudentOfficer.Size = new System.Drawing.Size(277, 36);
             this.btnStudentOfficer.TabIndex = 4;
             this.btnStudentOfficer.Text = "   Officer Records";
             this.btnStudentOfficer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentOfficer.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentOfficer.UseVisualStyleBackColor = false;
+            this.btnStudentOfficer.Click += new System.EventHandler(this.btnStudentOfficer_Click);
             // 
             // btnStudentRec
             // 
             this.btnStudentRec.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentRec.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentRec.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentRec.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentRec.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentRec.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentRec.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_what_i_do_241;
             this.btnStudentRec.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentRec.Location = new System.Drawing.Point(22, 199);
             this.btnStudentRec.Name = "btnStudentRec";
-            this.btnStudentRec.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentRec.Click += new System.EventHandler(this.btnStudentRec_Click);
             this.btnStudentRec.Size = new System.Drawing.Size(277, 36);
             this.btnStudentRec.TabIndex = 3;
             this.btnStudentRec.Text = "   Student Records";
             this.btnStudentRec.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentRec.UseVisualStyleBackColor = false;
+            this.btnStudentRec.Click += new System.EventHandler(this.btnStudentRec_Click);
             // 
             // btnStudentDepartment
             // 
             this.btnStudentDepartment.BackColor = System.Drawing.Color.Transparent;
+            this.btnStudentDepartment.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStudentDepartment.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudentDepartment.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStudentDepartment.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold);
             this.btnStudentDepartment.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btnStudentDepartment.Image = global::SCCRecordsManagementSystem.Properties.Resources.icons8_building_24__1_;
             this.btnStudentDepartment.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentDepartment.Location = new System.Drawing.Point(22, 161);
             this.btnStudentDepartment.Name = "btnStudentDepartment";
-            this.btnStudentDepartment.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnStudentDepartment.Click += new System.EventHandler(this.btnStudentDepartment_Click);
             this.btnStudentDepartment.Size = new System.Drawing.Size(277, 36);
             this.btnStudentDepartment.TabIndex = 2;
             this.btnStudentDepartment.Text = "   Departments";
             this.btnStudentDepartment.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStudentDepartment.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStudentDepartment.UseVisualStyleBackColor = false;
+            this.btnStudentDepartment.Click += new System.EventHandler(this.btnStudentDepartment_Click);
             // 
             // panel5
             // 
@@ -328,11 +349,11 @@
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Cambria", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.Font = new System.Drawing.Font("Cambria", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.Color.GhostWhite;
-            this.lblTitle.Location = new System.Drawing.Point(88, 20);
+            this.lblTitle.Location = new System.Drawing.Point(19, 19);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(155, 21);
+            this.lblTitle.Size = new System.Drawing.Size(168, 23);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Students Records";
             // 
@@ -365,11 +386,11 @@
             // 
             this.lblDetailsTitle.AutoSize = true;
             this.lblDetailsTitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblDetailsTitle.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDetailsTitle.Font = new System.Drawing.Font("Cambria", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDetailsTitle.ForeColor = System.Drawing.Color.MidnightBlue;
-            this.lblDetailsTitle.Location = new System.Drawing.Point(14, 8);
+            this.lblDetailsTitle.Location = new System.Drawing.Point(14, 9);
             this.lblDetailsTitle.Name = "lblDetailsTitle";
-            this.lblDetailsTitle.Size = new System.Drawing.Size(142, 22);
+            this.lblDetailsTitle.Size = new System.Drawing.Size(127, 20);
             this.lblDetailsTitle.TabIndex = 0;
             this.lblDetailsTitle.Text = "Student Details";
             // 
@@ -391,7 +412,7 @@
             this.lblNumber.BackColor = System.Drawing.Color.Transparent;
             this.lblNumber.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNumber.ForeColor = System.Drawing.Color.Black;
-            this.lblNumber.Location = new System.Drawing.Point(110, 38);
+            this.lblNumber.Location = new System.Drawing.Point(110, 36);
             this.lblNumber.Name = "lblNumber";
             this.lblNumber.Size = new System.Drawing.Size(220, 22);
             this.lblNumber.TabIndex = 2;
@@ -479,7 +500,7 @@
             this.lblGenderCaption.BackColor = System.Drawing.Color.Transparent;
             this.lblGenderCaption.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblGenderCaption.ForeColor = System.Drawing.Color.Black;
-            this.lblGenderCaption.Location = new System.Drawing.Point(345, 38);
+            this.lblGenderCaption.Location = new System.Drawing.Point(348, 38);
             this.lblGenderCaption.Name = "lblGenderCaption";
             this.lblGenderCaption.Size = new System.Drawing.Size(71, 20);
             this.lblGenderCaption.TabIndex = 9;
@@ -491,7 +512,7 @@
             this.lblGender.BackColor = System.Drawing.Color.Transparent;
             this.lblGender.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblGender.ForeColor = System.Drawing.Color.Black;
-            this.lblGender.Location = new System.Drawing.Point(440, 38);
+            this.lblGender.Location = new System.Drawing.Point(443, 38);
             this.lblGender.Name = "lblGender";
             this.lblGender.Size = new System.Drawing.Size(228, 22);
             this.lblGender.TabIndex = 10;
@@ -504,7 +525,7 @@
             this.lblEmailCaption.BackColor = System.Drawing.Color.Transparent;
             this.lblEmailCaption.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEmailCaption.ForeColor = System.Drawing.Color.Black;
-            this.lblEmailCaption.Location = new System.Drawing.Point(345, 68);
+            this.lblEmailCaption.Location = new System.Drawing.Point(348, 68);
             this.lblEmailCaption.Name = "lblEmailCaption";
             this.lblEmailCaption.Size = new System.Drawing.Size(58, 20);
             this.lblEmailCaption.TabIndex = 11;
@@ -516,7 +537,7 @@
             this.lblEmail.BackColor = System.Drawing.Color.Transparent;
             this.lblEmail.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEmail.ForeColor = System.Drawing.Color.Black;
-            this.lblEmail.Location = new System.Drawing.Point(440, 68);
+            this.lblEmail.Location = new System.Drawing.Point(443, 68);
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.Size = new System.Drawing.Size(228, 22);
             this.lblEmail.TabIndex = 12;
@@ -529,7 +550,7 @@
             this.lblContactCaption.BackColor = System.Drawing.Color.Transparent;
             this.lblContactCaption.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblContactCaption.ForeColor = System.Drawing.Color.Black;
-            this.lblContactCaption.Location = new System.Drawing.Point(345, 98);
+            this.lblContactCaption.Location = new System.Drawing.Point(348, 98);
             this.lblContactCaption.Name = "lblContactCaption";
             this.lblContactCaption.Size = new System.Drawing.Size(103, 20);
             this.lblContactCaption.TabIndex = 13;
@@ -541,7 +562,7 @@
             this.lblContact.BackColor = System.Drawing.Color.Transparent;
             this.lblContact.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblContact.ForeColor = System.Drawing.Color.Black;
-            this.lblContact.Location = new System.Drawing.Point(440, 98);
+            this.lblContact.Location = new System.Drawing.Point(447, 98);
             this.lblContact.Name = "lblContact";
             this.lblContact.Size = new System.Drawing.Size(228, 22);
             this.lblContact.TabIndex = 14;
@@ -554,7 +575,7 @@
             this.lblStatusCaption.BackColor = System.Drawing.Color.Transparent;
             this.lblStatusCaption.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblStatusCaption.ForeColor = System.Drawing.Color.Black;
-            this.lblStatusCaption.Location = new System.Drawing.Point(345, 128);
+            this.lblStatusCaption.Location = new System.Drawing.Point(348, 128);
             this.lblStatusCaption.Name = "lblStatusCaption";
             this.lblStatusCaption.Size = new System.Drawing.Size(62, 20);
             this.lblStatusCaption.TabIndex = 15;
@@ -566,7 +587,7 @@
             this.lblStatus.BackColor = System.Drawing.Color.Transparent;
             this.lblStatus.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblStatus.ForeColor = System.Drawing.Color.Black;
-            this.lblStatus.Location = new System.Drawing.Point(440, 128);
+            this.lblStatus.Location = new System.Drawing.Point(443, 128);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(228, 22);
             this.lblStatus.TabIndex = 16;
@@ -589,11 +610,11 @@
             // 
             this.txtSearch.Font = new System.Drawing.Font("Cambria", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtSearch.Location = new System.Drawing.Point(405, 68);
-            this.txtSearch.Name = "txtSearch";
-            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
             this.txtSearch.MaxLength = 60;
+            this.txtSearch.Name = "txtSearch";
             this.txtSearch.Size = new System.Drawing.Size(260, 28);
             this.txtSearch.TabIndex = 40;
+            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
             // 
             // pnlPhoto
             // 
@@ -614,7 +635,7 @@
             // 
             this.picPhoto.BackColor = System.Drawing.Color.White;
             this.picPhoto.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.picPhoto.Location = new System.Drawing.Point(25, 16);
+            this.picPhoto.Location = new System.Drawing.Point(25, 38);
             this.picPhoto.Name = "picPhoto";
             this.picPhoto.Size = new System.Drawing.Size(200, 200);
             this.picPhoto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -626,7 +647,7 @@
             this.lblPhotoName.BackColor = System.Drawing.Color.Transparent;
             this.lblPhotoName.Font = new System.Drawing.Font("Cambria", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPhotoName.ForeColor = System.Drawing.Color.MidnightBlue;
-            this.lblPhotoName.Location = new System.Drawing.Point(10, 224);
+            this.lblPhotoName.Location = new System.Drawing.Point(10, 232);
             this.lblPhotoName.Name = "lblPhotoName";
             this.lblPhotoName.Size = new System.Drawing.Size(230, 44);
             this.lblPhotoName.TabIndex = 1;
@@ -638,7 +659,7 @@
             this.lblPhotoInfo.BackColor = System.Drawing.Color.Transparent;
             this.lblPhotoInfo.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPhotoInfo.ForeColor = System.Drawing.Color.Black;
-            this.lblPhotoInfo.Location = new System.Drawing.Point(10, 270);
+            this.lblPhotoInfo.Location = new System.Drawing.Point(10, 275);
             this.lblPhotoInfo.Name = "lblPhotoInfo";
             this.lblPhotoInfo.Size = new System.Drawing.Size(230, 22);
             this.lblPhotoInfo.TabIndex = 2;
@@ -652,7 +673,7 @@
             this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAdd.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAdd.ForeColor = System.Drawing.Color.White;
-            this.btnAdd.Location = new System.Drawing.Point(25, 312);
+            this.btnAdd.Location = new System.Drawing.Point(25, 315);
             this.btnAdd.Name = "btnAdd";
             this.btnAdd.Size = new System.Drawing.Size(200, 40);
             this.btnAdd.TabIndex = 3;
@@ -668,13 +689,13 @@
             this.btnEdit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEdit.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEdit.ForeColor = System.Drawing.Color.Black;
-            this.btnEdit.Location = new System.Drawing.Point(25, 362);
+            this.btnEdit.Location = new System.Drawing.Point(25, 365);
             this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
             this.btnEdit.Size = new System.Drawing.Size(200, 40);
             this.btnEdit.TabIndex = 4;
             this.btnEdit.Text = "EDIT STUDENT";
             this.btnEdit.UseVisualStyleBackColor = false;
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
             // 
             // btnDelete
             // 
@@ -684,13 +705,13 @@
             this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDelete.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDelete.ForeColor = System.Drawing.Color.White;
-            this.btnDelete.Location = new System.Drawing.Point(25, 412);
+            this.btnDelete.Location = new System.Drawing.Point(25, 415);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             this.btnDelete.Size = new System.Drawing.Size(200, 40);
             this.btnDelete.TabIndex = 5;
             this.btnDelete.Text = "DELETE STUDENT";
             this.btnDelete.UseVisualStyleBackColor = false;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             // 
             // btnClear
             // 
@@ -702,11 +723,11 @@
             this.btnClear.ForeColor = System.Drawing.Color.Black;
             this.btnClear.Location = new System.Drawing.Point(1140, 64);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             this.btnClear.Size = new System.Drawing.Size(145, 30);
             this.btnClear.TabIndex = 46;
             this.btnClear.Text = "CLEAR FILTERS";
             this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // cmbFace
             // 
@@ -719,9 +740,9 @@
             "Not Registered"});
             this.cmbFace.Location = new System.Drawing.Point(972, 68);
             this.cmbFace.Name = "cmbFace";
-            this.cmbFace.SelectedIndexChanged += new System.EventHandler(this.filter_SelectedIndexChanged);
             this.cmbFace.Size = new System.Drawing.Size(160, 28);
             this.cmbFace.TabIndex = 45;
+            this.cmbFace.SelectedIndexChanged += new System.EventHandler(this.filter_SelectedIndexChanged);
             // 
             // cmbYear
             // 
@@ -736,9 +757,9 @@
             "4th Year"});
             this.cmbYear.Location = new System.Drawing.Point(846, 68);
             this.cmbYear.Name = "cmbYear";
-            this.cmbYear.SelectedIndexChanged += new System.EventHandler(this.filter_SelectedIndexChanged);
             this.cmbYear.Size = new System.Drawing.Size(115, 28);
             this.cmbYear.TabIndex = 44;
+            this.cmbYear.SelectedIndexChanged += new System.EventHandler(this.filter_SelectedIndexChanged);
             // 
             // cmbDepartment
             // 
@@ -747,44 +768,42 @@
             this.cmbDepartment.FormattingEnabled = true;
             this.cmbDepartment.Location = new System.Drawing.Point(675, 68);
             this.cmbDepartment.Name = "cmbDepartment";
-            this.cmbDepartment.SelectedIndexChanged += new System.EventHandler(this.filter_SelectedIndexChanged);
             this.cmbDepartment.Size = new System.Drawing.Size(165, 28);
             this.cmbDepartment.TabIndex = 43;
+            this.cmbDepartment.SelectedIndexChanged += new System.EventHandler(this.filter_SelectedIndexChanged);
             // 
             // dgvStudents
             // 
             this.dgvStudents.AllowUserToAddRows = false;
             this.dgvStudents.AllowUserToDeleteRows = false;
             this.dgvStudents.AllowUserToResizeRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.Black;
-            this.dgvStudents.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.Color.Black;
+            this.dgvStudents.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvStudents.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvStudents.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(73)))), ((int)(((byte)(118)))), ((int)(((byte)(159)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(73)))), ((int)(((byte)(118)))), ((int)(((byte)(159)))));
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.White;
-            this.dgvStudents.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(73)))), ((int)(((byte)(118)))), ((int)(((byte)(159)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(73)))), ((int)(((byte)(118)))), ((int)(((byte)(159)))));
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.Color.White;
+            this.dgvStudents.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvStudents.ColumnHeadersHeight = 34;
             this.dgvStudents.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvStudents.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Cambria", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(216)))), ((int)(((byte)(233)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvStudents.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgvStudents.EnableHeadersVisualStyles = false;
             this.dgvStudents.Location = new System.Drawing.Point(610, 299);
             this.dgvStudents.MultiSelect = false;
             this.dgvStudents.Name = "dgvStudents";
-            this.dgvStudents.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvStudents_CellDoubleClick);
-            this.dgvStudents.SelectionChanged += new System.EventHandler(this.dgvStudents_SelectionChanged);
             this.dgvStudents.ReadOnly = true;
             this.dgvStudents.RowHeadersVisible = false;
             this.dgvStudents.RowHeadersWidth = 51;
@@ -792,6 +811,8 @@
             this.dgvStudents.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvStudents.Size = new System.Drawing.Size(675, 296);
             this.dgvStudents.TabIndex = 47;
+            this.dgvStudents.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvStudents_CellDoubleClick);
+            this.dgvStudents.SelectionChanged += new System.EventHandler(this.dgvStudents_SelectionChanged);
             // 
             // lblEmpty
             // 
@@ -805,29 +826,6 @@
             this.lblEmpty.Text = "No students found.";
             this.lblEmpty.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblEmpty.Visible = false;
-            // 
-            // lblTotalStudents
-            // 
-            this.lblTotalStudents.BackColor = System.Drawing.Color.Transparent;
-            this.lblTotalStudents.Font = new System.Drawing.Font("Cambria", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalStudents.ForeColor = System.Drawing.Color.MidnightBlue;
-            this.lblTotalStudents.Location = new System.Drawing.Point(610, 597);
-            this.lblTotalStudents.Name = "lblTotalStudents";
-            this.lblTotalStudents.Size = new System.Drawing.Size(675, 20);
-            this.lblTotalStudents.TabIndex = 0;
-            this.lblTotalStudents.Text = "Total: 0 student(s)";
-            // 
-            // lblAttendanceSummary
-            // 
-            this.lblAttendanceSummary.BackColor = System.Drawing.Color.Transparent;
-            this.lblAttendanceSummary.Font = new System.Drawing.Font("Cambria", 8.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAttendanceSummary.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(29)))), ((int)(((byte)(57)))));
-            this.lblAttendanceSummary.Location = new System.Drawing.Point(6, 456);
-            this.lblAttendanceSummary.Name = "lblAttendanceSummary";
-            this.lblAttendanceSummary.Size = new System.Drawing.Size(238, 34);
-            this.lblAttendanceSummary.TabIndex = 0;
-            this.lblAttendanceSummary.Text = "";
-            this.lblAttendanceSummary.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // StudentRecords
             // 
